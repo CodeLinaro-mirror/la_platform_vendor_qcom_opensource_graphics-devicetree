@@ -65,6 +65,10 @@ ifeq ($(CONFIG_ARCH_BOURTZI), y)
 dtbo-y += gpu/bourtzi-gpu.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_WAIPIO), y)
+dtbo-y += gpu/waipio-gpu.dtbo \
+		gpu/waipio-v2-gpu.dtbo
+endif
 
 always-y    := $(dtb-y) $(dtbo-y)
 subdir-y    := $(dts-dirs)
